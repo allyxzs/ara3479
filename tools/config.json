@@ -1,0 +1,33 @@
+{
+ "n": 3479,
+ "name": "Container Gardening Care Coach",
+ "function": "plans a gentle care routine for containers: sessions, minutes per plant and review time",
+ "palette": "#38bdf8",
+ "layout": "orbit",
+ "port": 34790,
+ "defaults": [
+  3.0,
+  15.0,
+  16.0,
+  20.0
+ ],
+ "result": [
+  0.75,
+  2.81,
+  9.0,
+  12.0
+ ],
+ "inputs": [
+  "Care sessions per week",
+  "Minutes per session",
+  "Plants to care for",
+  "Review / notes share (%)"
+ ],
+ "outputs": [
+  "Care hours per week",
+  "Minutes per plant per week",
+  "Review minutes per week",
+  "4-week sessions goal"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M28 40 H92 L84 104 H36Z\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"8\"/><path d=\"M24 40 H96\" stroke=\"#38bdf8\" stroke-width=\"9\" stroke-linecap=\"round\"/></svg>"
+}
